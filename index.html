@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PS SERVICE - Tax & Accounting Consultant</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0b3d91;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+}
+
+/* SECTION */
+
+section{
+padding:60px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#0b3d91;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+.details{
+display:none;
+margin-top:15px;
+font-size:15px;
+}
+
+/* CONTACT */
+
+.contact{
+background:#0b3d91;
+color:white;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+}
+
+</style>
+
+<script>
+
+function toggleDetails(id){
+var x=document.getElementById(id);
+if(x.style.display==="block"){
+x.style.display="none";
+}else{
+x.style.display="block";
+}
+}
+
+</script>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="hero">
+
+<div>
+
+<h1>PS SERVICE</h1>
+<p>Trusted Tax & Accounting Consultant</p>
+
+</div>
+
+</div>
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p style="text-align:center;font-size:18px">
+
+Owner: <b>Piyush</b><br><br>
+
+PS SERVICE provides professional tax consultancy,
+GST filing, income tax filing, accounting and compliance services
+for businesses and individuals.
+
+</p>
+
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<!-- GST -->
+
+<div class="card" onclick="toggleDetails('gst')">
+<h3>GST Services</h3>
+
+<div id="gst" class="details">
+
+<ul>
+
+<li>GST Registration</li>
+<li>GSTR-1 Return Filing</li>
+<li>GSTR-3B Filing</li>
+<li>GSTR-7 Filing</li>
+<li>GST Annual Return (GSTR-9 / 9C)</li>
+<li>GST Notice Reply</li>
+<li>GST Amendment / Cancellation</li>
+<li>GST Consultancy</li>
+
+</ul>
+
+</div>
+</div>
+
+<!-- ITR -->
+
+<div class="card" onclick="toggleDetails('itr')">
+
+<h3>Income Tax Return</h3>
+
+<div id="itr" class="details">
+
+<ul>
+
+<li>ITR Filing for Individuals</li>
+<li>Business ITR Filing</li>
+<li>Tax Planning</li>
+<li>Income Tax Notice Reply</li>
+<li>Refund Processing</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- TDS -->
+
+<div class="card" onclick="toggleDetails('tds')">
+
+<h3>TDS / TCS Services</h3>
+
+<div id="tds" class="details">
+
+<ul>
+
+<li>TDS Return Filing (24Q / 26Q / 27Q)</li>
+<li>TCS Return Filing</li>
+<li>TDS Correction</li>
+<li>TDS Certificate (Form 16 / 16A)</li>
+<li>TDS Compliance</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- AUDIT -->
+
+<div class="card" onclick="toggleDetails('audit')">
+
+<h3>Audit Services</h3>
+
+<div id="audit" class="details">
+
+<ul>
+
+<li>GST Audit</li>
+<li>Income Tax Audit</li>
+<li>Internal Audit</li>
+<li>Balance Sheet Preparation</li>
+<li>Profit & Loss Statement</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- TALLY -->
+
+<div class="card" onclick="toggleDetails('tally')">
+
+<h3>Tally Services</h3>
+
+<div id="tally" class="details">
+
+<ul>
+
+<li>Tally Data Entry</li>
+<li>Tally GST Setup</li>
+<li>Accounting in Tally</li>
+<li>Tally Data Correction</li>
+<li>Monthly Accounting Reports</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- ACCOUNTING -->
+
+<div class="card" onclick="toggleDetails('acc')">
+
+<h3>Accounting Services</h3>
+
+<div id="acc" class="details">
+
+<ul>
+
+<li>Bookkeeping</li>
+<li>Bank Reconciliation</li>
+<li>Payroll Management</li>
+<li>Financial Reporting</li>
+<li>Ledger Maintenance</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<p><b>Owner:</b> Piyush</p>
+
+<p><b>Phone / WhatsApp:</b> 7065696547</p>
+
+<p><b>Email:</b> ps7725458@gmail.com</p>
+
+</section>
+
+<footer>
+
+<p>PS SERVICE | Owner: Piyush</p>
+
+<p>Phone: 7065696547 | Email: ps7725458@gmail.com</p>
+
+<p>© 2026 PS SERVICE</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917065696547">WhatsApp</a>
+
+</body>
+</html>
